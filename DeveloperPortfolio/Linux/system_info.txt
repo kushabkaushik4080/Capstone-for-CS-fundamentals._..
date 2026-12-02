@@ -1,0 +1,30 @@
+
+BEGINNER DEVELOPER ECOSYSTEM PORTFOLIO
+
+Q1 - CO1: Linux System Profile
+
+Student Name: Kushab Kaushik
+Programme: B.Tech Artificial Intelligence and Machine Learning
+University: K.R. Mangalam University
+
+Operating System: Ubuntu Linux
+Shell: Bash
+
+Purpose:
+This document contains basic Linux system information
+and demonstrates the use of Linux terminal commands.
+
+System Information Commands:
+1. uname -a
+2. hostname
+3. whoami
+4. pwd
+5. date
+6. df -h
+7. free -h
+8. ls -la
+
+Learning Outcome:
+Developed basic knowledge of Linux commands,
+system information, directory navigation and
+file management.

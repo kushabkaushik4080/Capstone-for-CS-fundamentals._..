@@ -1,0 +1,51 @@
+
+Q1 - CO1: Linux Commands Documentation
+
+1. pwd
+   Displays the present working directory.
+
+2. ls
+   Lists files and directories.
+
+3. ls -la
+   Displays all files, including hidden files.
+
+4. mkdir
+   Creates a new directory.
+
+5. touch
+   Creates an empty file.
+
+6. cd
+   Changes the current directory.
+
+7. cat
+   Displays file contents.
+
+8. cp
+   Copies files and directories.
+
+9. mv
+   Moves or renames files.
+
+10. rm
+    Removes files.
+
+11. whoami
+    Displays the current username.
+
+12. uname -a
+    Displays system information.
+
+13. df -h
+    Displays disk space usage.
+
+14. free -h
+    Displays memory information.
+
+15. date
+    Displays the current date and time.
+
+Conclusion:
+These commands help users navigate the Linux
+environment and manage files and system information.
